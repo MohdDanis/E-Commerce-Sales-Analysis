@@ -189,19 +189,18 @@ The monthly sales trend was analyzed in Power BI to identify periods of stronger
 ```text
 E-Commerce-Sales-Analysis/
 │
+├── Cleaned E-commerce Sales Dataset.csv
+├── E-Commerce Sales Analysis Dashboard.PNG
+├── Ecommerce_Sales_Analysis.sql
+├── Project_Summary_Ecommerce_Sales_Analysis.docx
 ├── README.md
 │
-├── Dataset/
-│   └── Cleaned E-commerce Sales Dataset.csv
-│
-├── SQL/
-│   └── Ecommerce_Sales_Analysis.sql
-│
-├── PowerBI/
-│   └── E-Commerce Sales Analysis Dashboard.pbix
-│
-├── Dashboard/
-│   └── E-Commerce Sales Analysis Dashboard.PNG
-│
-└── Documentation/
-    └── Project Summary.docx
+├── SQL_01_Overall_KPIs.PNG
+├── SQL_02_Data_Validation_Profit_Margin.PNG
+├── SQL_03_State_Wise_Sales_Profit.PNG
+├── SQL_04_Category_Wise_Sales_Profit.PNG
+├── SQL_05_Top_10_Products.PNG
+├── SQL_06_Payment_Mode_Analysis.PNG
+├── SQL_07_Monthly_Sales_Trend.PNG
+├── SQL_08_Monthly_Profit_Trend.PNG
+└── SQL_09_Discount_Profitability_Analysis.PNG
