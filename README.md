@@ -1,22 +1,45 @@
-# E-Commerce Sales Analysis
+# E-Commerce Sales & Profitability Analysis
 
-Which markets drive revenue, and which products contribute the most profit? I used Excel to prepare the data, SQL Server to check the orders and aggregate results, and DAX and Power BI to compare performance across states, categories, and months.
+**Business analytics portfolio · Excel · SQL Server · Power BI · DAX**
 
-![E-commerce dashboard showing monthly sales, category profit, and state performance](E-Commerce%20Sales%20Analysis%20Dashboard.PNG)
+## Project overview
 
-## Findings
+Which states and products drive revenue, and where is profitability strongest? This project analyzes **15,000 unique orders**, validates the cleaned records in SQL Server, and visualizes sales performance by product category, state, payment mode and month.
 
-| Measure | Result |
+| Key metric | Result |
 | --- | ---: |
 | Unique orders | 15,000 |
-| Sales | ₹49.38 million |
-| Profit | ₹7.38 million |
+| Total sales | ₹49.38 million |
+| Total profit | ₹7.38 million |
 | Profit margin | 14.94% |
 
-Uttar Pradesh led the states with **₹7.28 million in sales**. Electronics contributed **₹1.55 million in profit**, the most of any category. At the product level, tablets generated the most revenue at approximately ₹2.21 million.
+## Dashboard
 
-## Explore the analysis
+![Power BI e-commerce sales and profitability dashboard](E-Commerce%20Sales%20Analysis%20Dashboard.PNG)
 
-The SQL script checks row counts against distinct order IDs before calculating results. All 15,000 rows had unique order IDs. The remaining queries examine monthly sales and profit, payment preferences, and the relationship between discounts and profitability.
+## Key findings
 
-[SQL queries](Ecommerce_Sales_Analysis.sql) · [Validation results](SQL_02_Data_Validation_Profit_Margin.PNG) · [Cleaned dataset](Cleaned%20E-commerce%20Sales%20Dataset.csv) · [Project summary](Project_Summary_Ecommerce_Sales_Analysis.docx)
+- **Uttar Pradesh** led state sales at ₹7.28 million.
+- **Electronics** led category profit at approximately ₹1.55 million.
+- **Tablets** led product revenue at approximately ₹2.21 million.
+- Monthly trends, payment modes and discount-related profitability are explored in the SQL analysis.
+
+## Methodology
+
+1. Cleaned transaction data using Excel.
+2. Validated row counts against distinct order IDs in SQL Server (both equal 15,000).
+3. Aggregated revenue, profit, margin and trends using SQL.
+4. Used Power BI and DAX for the dashboard.
+
+## SQL evidence
+
+| Analysis | Screenshot |
+| --- | --- |
+| Overall KPIs | [View results](SQL_01_Overall_KPIs.PNG) |
+| Validation and profit margin | [View results](SQL_02_Data_Validation_Profit_Margin.PNG) |
+| State performance | [View results](SQL_03_State_Wise_Sales_Profit.PNG) |
+| Category performance | [View results](SQL_04_Category_Wise_Sales_Profit.PNG) |
+
+The remaining queries (top products, payment modes, monthly sales and profit, and discounts) are available in the SQL script. The older screenshots for queries 05–09 contain duplicate images and are not treated as independent evidence.
+
+**Project files:** [Cleaned dataset](Cleaned%20E-commerce%20Sales%20Dataset.csv) · [SQL queries](Ecommerce_Sales_Analysis.sql) · [Project summary](Project_Summary_Ecommerce_Sales_Analysis.docx)
